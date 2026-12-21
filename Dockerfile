@@ -3,7 +3,7 @@
 
 
 #### Node
-FROM node:24.22.1-alpine3.23@sha256:0468540aa58203ff9e40c2aab3907c52644ab818af6176b1c70a026137dc92a2 AS nodejs
+FROM node:26.14.0-alpine3.23@sha256:b8c56f4bf34a261b6f580d6b0bc56cee3bd0271208a8457935d47d5778b411cc AS nodejs
 
 #### Builder
 FROM hexpm/elixir:1.20.5-erlang-28.5.0.9-alpine-3.23.8@sha256:f8135756df111f345f47349ff9396aa9d9a8819d34c5d7e03861a969702fa11e AS buildcontainer
